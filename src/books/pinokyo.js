@@ -1,0 +1,32 @@
+export default {
+  id: 'pinokyo', n: 5, title: 'Pinocchio', author: 'Carlo Collodi',
+  blurb: 'A talking piece of wood learns how to become a real boy.',
+  cover: { sky: 'peach', base: 'floor', items: [['theatre', 0, 1.15], ['P', 0, 1.35, { aL: 70, aR: 110 }], ['G', -165, 1.0], ['books', 170, 1.1], ['star', -150, .7, {}, 430]] },
+  spineArt: ['P', -4, .54, {}],
+  secret: ['ladybug', {}, .6],
+  cast: { P: ['person', { head: 'wood', skin: '#F1C5A9', hat: 'paper', nose: 26, hs: 'short', hair: '#594B40', c1: '#F3DFA2', c2: '#B46055', pat: 'flower', legs: '#527F80', boots: '#A4654E' }], G: ['person', { hs: 'short', hair: '#DED2BF', beard: '#FAF7F0', glasses: 1, c1: '#91AEC9', vest: '#A4654E', legs: '#594B40' }], F: ['person', { hs: 'long', hair: '#91AEC9', wear: 'robe', c1: '#DCEBF2', c2: '#F3DFA2', wings: 1, hR: ['star', .45], aR: 120 }] },
+  env: { ground: 'meadow', grass: ['#758B65', '#B8C8A9', '#B18C3E'], density: 1, sky: ['dawn', 'day', 'gold'], fx: ['leaves', 'motes'], ambient: 'meadow',
+    props: [['house', { roof: '#A4654E', wall: '#F0E8DA' }, 1.9, 4], ['pine', { c: '#91A68A' }, 1.8, 6], ['tree', { c: '#B8C8A9' }, 1.8, 5], ['lamp', {}, 1.6, 4], ['tent', {}, 2.2, 1]] },
+  back: {
+    shop: ['floor', [['workshop', 0, 1.85]]],
+    town: ['rock', [['hills', 0, 1.15], ['house', -320, 1.45, { roof: '#A4654E' }], ['house', 20, 1.2, { roof: '#BC8061', wall: '#F0E8DA' }], ['house', 340, 1.5, { roof: '#B46055', wall: '#DCEBF2' }]]],
+    stage: ['floor', [['theatre', 0, 1.8]]],
+    wood: ['dark', [['hills', 0, 1.15, { c: '#91A68A' }], ['tree', -340, 1.4, { c: '#91A68A' }], ['house', 80, 1, { wall: '#FAF7F0', roof: '#91AEC9' }], ['pine', 370, 1.4]]],
+    sea: ['water', [['mountains', 0, 1.15, { c: '#BBD8EA' }], ['waves', 0, 1.15], ['cliff', -410, 1.1]]] },
+  mid: {
+    bench: ['floor', [['table', -360, 1.05, { c: '#A48D78' }], ['hearth', 370, 1.15]]],
+    street: ['rock', [['lamp', -430, 1.3], ['fence', 330, 1.4], ['well', -250, .9]]],
+    bushes: ['grass', [['bush', -420, 1.7, { fl: '#F3DFA2' }], ['fern', 400, 1.6], ['mushroom', 260, .7]]],
+    surf: ['water', [['rocks', -430, 1.3], ['rocks', 430, 1.4]]] },
+  front: { floor: ['floor', [['books', -470, 1], ['ladybug', 440, 1.1]]], grass: ['grass', [['flowers', -460, 1], ['flowers', 460, 1.1]]], sea: ['water', []] },
+  spreads: [
+    { t: 'The wood that laughed', x: 'Old Geppetto was carving a puppet from a piece of wood. As soon as it had a mouth, it laughed. As soon as it had legs, it ran. “Your name shall be Pinocchio,” said Geppetto.', g: 'wood', c: ['shop', 'bench', [['G', -250, 1.25], ['P', 230, 1.05, { aL: 80, aR: 100 }]], 'floor'], fl: [['star', 0, 480, .6]] },
+    { t: 'One coat, one book', x: 'So that Pinocchio could go to school, Geppetto sold his only coat and bought a spelling book. It was snowing. “Where is your coat, Papa?” “It was too warm for me,” said Geppetto.', g: 'cobble', c: ['town', 'street', [['G', -240, 1.25, { hR: ['books', .3], aR: 60 }], ['P', 220, 1.1, { f: -1 }]], 'floor'], fl: [['cloud', -200, 560, .7], ['snowflake', 160, 480, .7]], sec: -430 },
+    { t: 'The puppet theatre', x: 'Drums were beating down the road. Pinocchio forgot about school and traded his book for a ticket. The puppets hugged him like a brother. But when evening came, his heart ached. Papa was waiting.', g: 'wood', c: ['stage', 'street', [['person', -290, 1.1, { head: 'wood', skin: '#F1C5A9', hat: 'bow', hatc: '#B46055', hs: 'curly', hair: '#A96B73', wear: 'dress', c1: '#A3CBC9' }], ['P', 230, 1.15, { aL: 110, aR: 110 }]], 'floor'], fl: [['star', 0, 540, .8]] },
+    { t: 'The fox and the cat', x: 'A fox and a cat whispered to him, “Bury your coins, and by morning there will be a money tree!” Pinocchio believed them. In the morning there was no tree, no money, and no new friends.', g: 'forest', c: ['wood', 'bushes', [['person', -400, 1.15, { head: 'wolf', skin: '#DDB09A', c1: '#637D57', hat: 'top', tail: 1 }], ['person', -240, 1, { head: 'cat', c1: '#8875AC', glasses: 1 }], ['P', 240, 1.1, { f: -1 }], ['sack', 390, .8]], 'grass'], fl: [['moon', 220, 500, .7]] },
+    { t: 'The nose that grew', x: 'The fairy with blue hair asked, “Where are the coins?” “I lost them,” said Pinocchio. His nose grew. “I swallowed them.” It grew again! The fairy smiled. “A lie always shows, dear puppet.”', g: 'path', c: ['wood', 'bushes', [['F', -250, 1.3], ['P', 210, 1.15, { nose: 105, wow: 1 }]], 'grass'], fl: [['bird', 300, 330, .7, { c: '#E4A297' }]], sec: 420 },
+    { t: 'The Land of Toys', x: 'They went to a land with no lessons at all. For five months they only played. One morning Pinocchio’s ears grew long and a tail appeared. Idleness was turning him into a donkey.', g: 'cobble', c: ['stage', 'street', [['beast', -290, 1.1, { c: '#A48D78', ear: 'long', tail: 'long', r: 30, L: 120 }], ['person', 230, 1.1, { head: 'rabbit', skin: '#DED2BF', c1: '#F3DFA2', c2: '#B46055', pat: 'flower', hat: 'paper', legs: '#527F80' }]], 'floor'], fl: [['balloon', -330, 330, .6], ['kite', 330, 420, .8]] },
+    { t: 'Inside the great fish', x: 'Pinocchio jumped into the sea and an enormous fish swallowed him. In the dark a candle was burning, and at the table sat Geppetto! The puppet took his father on his back and swam all the way to shore.', g: 'sea', c: ['sea', 'surf', [['whale', -260, 1.25, {}, 10], ['boat', 230, .9], ['P', 380, .85, { f: -1 }]], 'sea'], fl: [['cloud', 230, 540, .8], ['star', -60, 500, .5]], sec: 430 },
+    { t: 'A real boy', x: 'Pinocchio worked hard, cared for his father and learned to read. One morning the mirror showed no puppet, but a smiling boy. On a chair sat the old wooden puppet. “How glad I am to have grown,” he said.', g: 'wood', c: ['shop', 'bench', [['G', -260, 1.25, { aR: 70 }], ['person', -120, 1, { hs: 'short', hair: '#594B40', c1: '#F3DFA2', c2: '#B46055', legs: '#527F80' }], ['mirror', 230, 1.1], ['P', 380, .75, { aL: 10, aR: 10 }]], 'floor'], fl: [['star', 60, 500, .8]] },
+  ],
+};

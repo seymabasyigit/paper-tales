@@ -1,0 +1,31 @@
+export default {
+  id: 'cizmeli-kedi', n: 9, title: 'Puss in Boots', author: 'Charles Perrault',
+  blurb: 'A pair of boots, a sack and boundless confidence.',
+  cover: { sky: 'butter', base: 'grass', items: [['castle', 90, .85, {}, 60], ['windmill', -170, .9, {}, 20], ['P', -10, 1.6, { hR: ['sack', .5, 30] }], ['corn', 190, .8], ['flowers', -180, .8]] },
+  spineArt: ['P', 0, .52, { hR: null, tail: 0 }],
+  secret: ['crown', {}, .5],
+  cast: { P: ['person', { head: 'cat', skin: '#F1C5A9', stripe: '#BC8061', hat: 'brim', hatc: '#476887', feather: '#E4A297', cape: '#60748E', c1: '#A3CBC9', c2: '#FAF7F0', legs: '#F1C5A9', bigboots: '#A4654E', tail: 1 }], M: ['person', { hs: 'short', hair: '#594B40', c1: '#A5B99A', c2: '#FAF7F0', legs: '#A48D78' }], K: ['person', { hs: 'short', hair: '#DED2BF', beard: '#FAF7F0', hat: 'crown', wear: 'robe', c1: '#A96B73', c2: '#F3DFA2' }], Q: ['person', { hs: 'long', hair: '#BC8061', hat: 'crown', wear: 'dress', c1: '#E6B9BB', c2: '#FAF7F0', pat: 'flower' }] },
+  env: { ground: 'meadow', grass: ['#A5B99A', '#B18C3E', '#758B65'], density: 1, sky: ['dawn', 'day', 'gold'], fx: ['petals', 'motes'], ambient: 'meadow',
+    props: [['corn', {}, 1.7, 8], ['roundtree', { c: '#B8C8A9' }, 2, 6], ['windmill', {}, 2.6, 2], ['sunflower', {}, 1.4, 6], ['castle', { roof: '#BC8061' }, 2.6, 1]] },
+  back: {
+    mill: ['grass', [['hills', 0, 1.15], ['windmill', -290, 1.8], ['tree', 350, 1.35]]],
+    field: ['grass', [['hills', 0, 1.15, { c: '#F3DFA2' }], ['castle', 260, 1.05, { roof: '#A96B73' }, 60], ['roundtree', -390, 1.5], ['roundtree', -230, 1.1]]],
+    river: ['water', [['hills', 0, 1.15], ['bridge', 0, 1.7, {}, 30], ['tree', -410, 1.3], ['birch', 410, 1.2, { c: '#A5B99A' }]]],
+    ogre: ['rock', [['mountains', 0, 1.15, { c: '#CEC5E3' }], ['castle', 0, 1.65, { c: '#DED2BF', roof: '#8875AC' }]]],
+    throne: ['floor', [['window', 0, 1.75, { c: '#F1C5A9', sky: '#BBD8EA' }], ['throne', -390, 1.7], ['throne', 390, 1.7, { c2: '#A3CBC9' }]]] },
+  mid: {
+    corn: ['grass', [['corn', -420, 1.5], ['corn', 420, 1.5], ['flowers', 250, 1]]],
+    fence: ['grass', [['fence', -400, 1.4], ['bush', 420, 1.6, { fl: '#E4A297' }], ['well', 250, .9]]],
+    reeds: ['water', [['reeds', -430, 1.5], ['reeds', 430, 1.6], ['lily', 240, 1]]] },
+  front: { grass: ['grass', [['flowers', -460, 1], ['flowers', 470, 1]]], floor: ['floor', [['sack', -490, .9]]] },
+  spreads: [
+    { t: 'An inheritance with whiskers', x: 'When the miller died, the eldest son got the mill, the second the donkey, and the youngest only a cat. The boy sighed. The cat looked up. “Get me a pair of boots and leave the rest to me.”', g: 'path', c: ['mill', 'fence', [['M', -240, 1.25, { sad: 1 }], ['P', 220, 1, { hat: '', cape: '', bigboots: '', boots: '#F1C5A9', f: -1 }]], 'grass'], fl: [['sun', 90, 520, .7]] },
+    { t: 'The boots fit perfectly', x: 'The boots squeaked with newness. The cat put bran in his sack and lay down in the grass. When a curious rabbit hopped in, he pulled the string. “This one,” he said, “goes straight to the King!”', g: 'meadow', c: ['field', 'corn', [['P', -250, 1.35, { aR: 100 }], ['sack', 210, 1.3], ['beast', 350, .9, { c: '#DED2BF', ear: 'long', tail: 'stub', L: 74, h: 38, r: 24, sn: 8 }, 0, 1]], 'grass'], fl: [['butterfly', 0, 470, .7]], sec: 440 },
+    { t: 'The Marquis of Carabas', x: 'The cat bowed low. “A gift for Your Majesty from my master, the Marquis of Carabas.” There was no such person; his master was only a poor boy. But the King liked this courteous cat very much.', g: 'tile', c: ['throne', 'fence', [['P', -250, 1.2, { hR: ['sack', .5, 30], aR: 70 }], ['K', 220, 1.3, { f: -1 }], ['Q', 380, 1.15, { f: -1 }]], 'floor'], fl: [['star', 0, 540, .5]] },
+    { t: 'A marquis in the river', x: 'One day, as the royal coach came by, the cat cried, “Help! The Marquis of Carabas is drowning!” The boy was only swimming. The King gave him his finest clothes, and the Princess smiled.', g: 'river', c: ['river', 'reeds', [['P', -260, 1.2, { aL: 120, aR: 120, wow: 1 }], ['M', 230, .9, { aR: 120 }], ['Q', 400, 1.1, { f: -1 }]], 'grass'], fl: [['cloud', 0, 540, .8]], sec: -440 },
+    { t: 'The fields of wheat', x: 'The cat ran ahead. “If the King asks,” he told the farmers, “say these fields belong to the Marquis of Carabas!” In every field the King heard the same name, and his eyes grew wider and wider.', g: 'path', c: ['field', 'corn', [['P', -270, 1.2, { aR: 110 }], ['person', 210, 1.15, { hat: 'brim', hatc: '#F3DFA2', c1: '#DDB09A', legs: '#476887', hs: 'short', hair: '#594B40', skin: '#D8A884' }], ['person', 360, 1.1, { hs: 'braids', hair: '#594B40', skin: '#D8A884', wear: 'dress', c1: '#A5B99A', apron: '#FAF7F0' }]], 'grass'], fl: [['sun', -160, 520, .7]] },
+    { t: 'The ogre’s castle', x: 'The true owner of those lands was an ogre who could change his shape. In an instant he became a lion! The cat trembled but did not show it. “And could you also become a very small mouse?”', g: 'stone', c: ['ogre', 'fence', [['P', -270, 1.15, { wow: 1 }], ['beast', 270, 1.4, { c: '#F3DFA2', mane: 1, ear: 'round', teeth: 1, r: 36 }, 0, 1]], 'floor'], fl: [['cloud', -330, 560, .7, { c: '#CEC5E3' }], ['cloud', 330, 540, .8, { c: '#CEC5E3' }]] },
+    { t: 'Hop!', x: 'The ogre loved to boast. At once he turned into a tiny mouse, and the cat did what cats do. Hop! And so the castle had a new master. Just then, the royal coach arrived at the gate.', g: 'stone', c: ['ogre', 'fence', [['P', -250, 1.35, { aL: 100, aR: 110 }], ['person', 240, .6, { head: 'mouse', c1: '#CEC5E3', wow: 1 }]], 'floor'], fl: [['star', 30, 580, .6]], sec: 430 },
+    { t: 'A story come true', x: 'The wedding lasted three days. The miller’s son never needed to pretend again, for he had truly become a good marquis. As for the cat, he chased mice only when he felt like it.', g: 'tile', c: ['throne', 'corn', [['M', -330, 1.2, { hat: 'crown', c1: '#91AEC9', cape: '#A96B73' }], ['Q', -190, 1.15], ['P', 240, 1.25, { hR: ['flowers', .4], aR: 110 }]], 'floor'], fl: [['star', 60, 560, .6], ['star', -60, 520, .5]] },
+  ],
+};

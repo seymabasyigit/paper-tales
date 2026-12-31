@@ -1,0 +1,30 @@
+export default {
+  id: 'kara-balik', n: 1, title: 'The Little Black Fish', author: 'Samad Behrangi', demo: true,
+  blurb: 'Following a hum inside a shell, from the stream to the sea.',
+  tale: 'The Hum of the Sea',
+  cover: { sky: 'ocean', base: 'water', items: [['weed', -190, 1.1], ['weed', 195, 1.2, {}, 0, 1], ['rocks', -120, .9], ['coral', 130, .9], ['blackfish', 0, 2.0, {}, 80], ['shoal', 60, .55, {}, 330], ['shell', -20, .8]] },
+  spineArt: ['blackfish', 6, .72, {}],
+  secret: ['shell', {}, .42],
+  env: { ground: 'bank', grass: ['#637D57', '#A5B99A', '#758B65'], density: 1, sky: ['dawn', 'day', 'gold'], water: '#A3CBC9', fx: ['bubbles', 'motes'], ambient: 'stream',
+    props: [['reeds', {}, 1.5, 9], ['rocks', {}, 1.6, 7], ['bush', { c: '#A5B99A' }, 1.4, 5], ['waterfall', {}, 2.4, 1]] },
+  back: {
+    spring: ['grass', [['hills', 0, 1.15], ['waterfall', 0, 1.55], ['tree', -370, 1.25], ['birch', 380, 1.2, { c: '#A5B99A' }]]],
+    pool: ['rock', [['hills', 0, 1.15, { c: '#B7C9BB' }], ['roundtree', -400, 1.5], ['reeds', -210, 1.9], ['cliff', 250, 1.5], ['tree', 440, 1.1]]],
+    deep: ['rock', [['backdrop', 0, 1, { c: '#7899AB' }], ['cave', -300, 1.7, { c: '#7899AB', g: '#527F80' }], ['weed', 110, 2.1], ['weed', 330, 2.4], ['coral', 440, 2.2]]],
+    sea: ['water', [['mountains', 0, 1.15, { c: '#DCEBF2' }, 30], ['waves', 0, 1.15], ['island', -290, 1.2, {}, 60], ['boat', 320, 1.6, {}, 40]]] },
+  mid: {
+    reeds: ['water', [['reeds', -430, 1.6], ['reeds', 420, 1.8, {}, 0, 1], ['lily', -190, 1.2], ['lily', 210, 1.3]]],
+    stones: ['rock', [['rocks', -400, 1.6], ['fern', -230, 1.2], ['rocks', 400, 1.8, {}, 0, 1], ['reeds', 250, 1.3]]],
+    weeds: ['rock', [['weed', -440, 1.9], ['coral', -270, 1.8], ['weed', 420, 2], ['coral', 260, 1.6, { c: '#E6B9BB' }]]] },
+  front: { water: ['water', [['pebbles', -420, 1.4], ['pebbles', 420, 1.4]]], bank: ['grass', [['flowers', -470, 1], ['snail', 460, 1]]] },
+  spreads: [
+    { t: 'The small spring', x: 'At the foot of a mountain lay a tiny spring, where the sun scattered golden scales. In it lived a fish darker than the night and livelier than curiosity itself.', g: 'river', c: ['spring', 'reeds', [['blackfish', -190, 1.25, {}, 40], ['lily', 260, 1.4], ['frogsit', 270, .9, {}, 26]], 'bank'], fl: [['sun', 380, 520, .7], ['cloud', -180, 540, .7]] },
+    { t: 'The sound in the shell', x: 'One morning it found an empty shell at the bottom of the water. It listened closely. A long, soft hum came from inside. “Where does this sound live?” it asked the snail.', g: 'river', c: ['pool', 'stones', [['blackfish', -250, 1.15, {}, 30], ['shell', -90, 1], ['snail', 250, 1.6, {}, 0, 1]], 'water'], fl: [['butterfly', 230, 420, .7, { c: '#F3DFA2' }]], sec: -400 },
+    { t: 'The way of the current', x: '“From the sea,” said the snail, “but the sea is very far.” The little fish smiled. “Far is only a place I have not swum to yet.” It flicked its tail and slipped into the current.', g: 'river', c: ['spring', 'stones', [['blackfish', 200, 1.3, {}, 50], ['snail', -330, 1.2], ['rocks', 420, .8]], 'water'], fl: [['cloud', -330, 540, .8], ['flybird', 220, 520, .7]] },
+    { t: 'The turtle’s back', x: 'Below the falls the water foamed and roared. An old turtle made a shelter of her shell. “There is no shame in fear,” she said, “as long as fear does not choose the road for you.”', g: 'river', c: ['pool', 'reeds', [['turtle', -280, 1.9], ['blackfish', 210, 1.1, {}, 30, 1]], 'water'], fl: [['sun', -330, 500, .7]] },
+    { t: 'The dark passage', x: 'Where the stream ended, a dark passage began. Inside, a lost shoal of small fish was trembling. “Follow me,” said the black fish. “I know the colour of the dark.”', g: 'deep', c: ['deep', 'weeds', [['blackfish', 230, 1.3, {}, 60], ['shoal', -280, 1.3, {}, 40]], 'water'], fl: [['crystal', -60, 330, .5]], sec: 430 },
+    { t: 'The door of light', x: 'Tail after tail, they swam. Then the dark grew thin, the water grew warm, and a salty light embraced them all. The hum was no longer inside a shell. It was the whole world.', g: 'deep', c: ['deep', 'weeds', [['shoal', 270, 1.35], ['blackfish', -230, 1.4, {}, 70], ['crab', -440, .9]], 'water'], fl: [['sun', 130, 500, .7]] },
+    { t: 'The sea', x: 'The sea was one enormous song with a thousand streams inside it. A blue whale leaned close. “Which stream’s note are you?” “The smallest one,” said the fish proudly.', g: 'sea', c: ['sea', 'weeds', [['whale', -270, 1.15, {}, 20], ['blackfish', 260, 1, {}, 60, 1]], 'water'], fl: [['cloud', 230, 520, .8], ['flybird', -60, 480, .7]], sec: -420 },
+    { t: 'A shell sent upstream', x: 'The little black fish breathed its own voice into a shell and gave it to the travelling birds. Ever since, the young ones in the spring listen to it, then turn to look downstream.', g: 'sea', c: ['sea', 'reeds', [['blackfish', -230, 1.4, {}, 60], ['shell', 200, 1.3], ['crab', 370, 1]], 'water'], fl: [['flybird', 150, 500, .9], ['flybird', -120, 540, .65], ['sun', 370, 480, .8]] },
+  ],
+};

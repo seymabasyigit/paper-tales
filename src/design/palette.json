@@ -1,0 +1,35 @@
+{
+  "neutral": { "100": "#FAF7F0", "200": "#F0E8DA", "300": "#DED2BF", "400": "#A48D78", "500": "#594B40" },
+  "color": {
+    "cloud-blue":  { "light": "#BBD8EA", "dark": "#638DA9" },
+    "mist-blue":   { "light": "#DCEBF2", "dark": "#7899AB" },
+    "powder-blue": { "light": "#91AEC9", "dark": "#476887" },
+    "midnight-ink":{ "light": "#60748E", "dark": "#35445B" },
+    "soft-sage":   { "light": "#B8C8A9", "dark": "#758B65" },
+    "sage-green":  { "light": "#B7C9BB", "dark": "#647F6D" },
+    "meadow-green":{ "light": "#A5B99A", "dark": "#637D57" },
+    "forest-green":{ "light": "#91A68A", "dark": "#48634A" },
+    "dusty-rose":  { "light": "#E6B9BB", "dark": "#A96B73" },
+    "peach-sorbet":{ "light": "#F1C5A9", "dark": "#BC8061" },
+    "butter-yellow":{ "light": "#F3DFA2", "dark": "#B18C3E" },
+    "lavender-mist":{ "light": "#CEC5E3", "dark": "#8875AC" },
+    "faded-coral": { "light": "#E4A297", "dark": "#B46055" },
+    "muted-ocean": { "light": "#A3CBC9", "dark": "#527F80" },
+    "antique-terracotta": { "light": "#DDB09A", "dark": "#A4654E" }
+  },
+  "book": {
+    "kara-balik":   { "light": "#A3CBC9", "dark": "#527F80" },
+    "kucuk-prens":  { "light": "#A5B7D6", "dark": "#526A94" },
+    "alice":        { "light": "#CEC5E3", "dark": "#8875AC" },
+    "peter-pan":    { "light": "#B7C9BB", "dark": "#647F6D" },
+    "pinokyo":      { "light": "#DDB09A", "dark": "#A4654E" },
+    "oz":           { "light": "#9EC6B8", "dark": "#507F70" },
+    "kirmizi":      { "light": "#DDA09E", "dark": "#A45154" },
+    "hansel":       { "light": "#E6CBAB", "dark": "#A47C53" },
+    "cizmeli-kedi": { "light": "#F1C5A9", "dark": "#BC8061" },
+    "ordek":        { "light": "#F3DFA2", "dark": "#B18C3E" },
+    "karlar":       { "light": "#BBD8EA", "dark": "#638DA9" },
+    "orman":        { "light": "#A5B99A", "dark": "#637D57" }
+  },
+  "accessible": { "cta": "#4C6555", "cta-hover": "#40564A", "focus": "#476887" }
+}

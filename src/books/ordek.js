@@ -1,0 +1,30 @@
+export default {
+  id: 'ordek', n: 10, title: 'The Ugly Duckling', author: 'Hans Christian Andersen',
+  blurb: 'Four seasons with a chick who looked like no one else.',
+  cover: { sky: 'butter', base: 'water', items: [['reeds', -200, 1.3], ['reeds', 205, 1.4, {}, 0, 1], ['swan', 50, 1.2, {}, 20], ['ugly', -100, 1.15, {}, 10], ['lily', 130, .9], ['sun', -120, .8, {}, 400]] },
+  spineArt: ['swan', 0, .66, {}],
+  secret: ['egg', {}, .6],
+  cast: { U: ['ugly', {}], D: ['duckling', {}], M: ['duck', {}], Z: ['swan', {}] },
+  env: { ground: 'bank', grass: ['#A5B99A', '#B18C3E', '#758B65'], density: 1, sky: ['day', 'snowday', 'gold'], water: '#A3CBC9', fx: ['motes', 'leaves'], ambient: 'stream',
+    props: [['reeds', {}, 1.7, 13], ['birch', { c: '#F3DFA2' }, 2, 5], ['lily', {}, 1.3, 5], ['bush', { fl: '#F3DFA2' }, 1.5, 6]] },
+  back: {
+    farm: ['grass', [['hills', 0, 1.15], ['house', -290, 1.5, { roof: '#B18C3E' }], ['tree', 340, 1.35], ['fence', 90, 1.3]]],
+    marsh: ['water', [['hills', 0, 1.15, { c: '#A5B99A' }], ['reeds', -400, 2.2], ['reeds', 400, 2.4], ['birch', 250, 1.2, { c: '#F1C5A9' }]]],
+    winter: ['snow', [['mountains', 0, 1.15, { c: '#BBD8EA' }], ['bare', -340, 1.4, { snow: 1 }], ['pine', 350, 1.4, { snow: 1, c: '#7899AB' }]]],
+    spring: ['water', [['hills', 0, 1.15], ['roundtree', -360, 1.6, { fl: '#E6B9BB' }], ['roundtree', 370, 1.7, { fl: '#FAF7F0' }], ['bridge', 0, 1.3, {}, 40]]] },
+  mid: {
+    yard: ['grass', [['bush', -430, 1.6, { fl: '#F3DFA2' }], ['well', 420, 1.3], ['flowers', 260, 1]]],
+    reeds: ['water', [['reeds', -430, 1.6], ['lily', 260, 1.3], ['reeds', 440, 1.4]]],
+    snow: ['snow', [['pine', -430, .8, { snow: 1 }], ['crystal', 420, 1.2]]] },
+  front: { grass: ['grass', [['flowers', -460, 1], ['snail', 460, .9]]], water: ['water', [['lily', -450, 1]]], snow: ['snow', []] },
+  spreads: [
+    { t: 'The last egg', x: 'One summer day a mother duck sat upon her eggs. One by one they cracked: peep, peep! Only the largest was left. At last it opened too, and out came a big, grey little one.', g: 'meadow', c: ['farm', 'yard', [['M', -270, 1.4], ['nest', 200, 1.5], ['D', 370, .9], ['D', 460, .8, {}, 0, 1]], 'grass'], fl: [['sun', 100, 520, .7]] },
+    { t: 'Like nobody else', x: '“How big he is! How odd!” said everyone in the yard. Some pecked him and some laughed. The little one hid under his own wings. And yet he swam better than any of them.', g: 'path', c: ['farm', 'yard', [['U', 230, 1.15, {}, 0, 1], ['M', -400, 1.1], ['D', -250, 1], ['D', -140, .9]], 'grass'], fl: [['cloud', 0, 540, .8]], sec: 440 },
+    { t: 'Beyond the fence', x: 'One night he jumped over the fence and ran as far as the great marsh. “What sort of bird are you?” asked the wild ducks. He did not know. “I have not found out yet,” was all he could say.', g: 'river', c: ['marsh', 'reeds', [['U', -240, 1.15], ['duck', 260, 1.2, { c: '#A5B99A', wing: '#758B65' }, 0, 1], ['duck', 430, 1, { c: '#DDB09A', wing: '#A48D78' }, 0, 1]], 'water'], fl: [['moon', 70, 470, .8]] },
+    { t: 'White birds in the sky', x: 'In autumn, as the sun was setting, a flock of white birds with long necks rose into the air. He did not know their name, but something in him called to them in a voice he had never heard before.', g: 'river', c: ['marsh', 'reeds', [['U', -230, 1.2], ['reeds', 300, .9]], 'water'], fl: [['flybird', 120, 480, 1], ['flybird', -40, 540, .85], ['flybird', 280, 540, .8], ['sun', -300, 440, .7, { face: false }]] },
+    { t: 'The long winter', x: 'Winter came and the lake froze over. All night the young bird beat his wings to keep the ice from closing. In the morning a farmer found him, broke the ice, and warmed him inside his coat.', g: 'snow', c: ['winter', 'snow', [['U', -230, 1.15], ['person', 250, 1.35, { hs: 'short', hair: '#594B40', beard: '#A48D78', hat: 'cap', hatc: '#A4654E', c1: '#91AEC9', scarf: '#E4A297', f: -1 }]], 'snow'], fl: [['snowflake', 0, 480, .8], ['snowflake', -300, 540, .6], ['snowflake', 330, 560, .6]], sec: -430 },
+    { t: 'When the ice melted', x: 'Then one morning the sun was warm and the lark was singing. He opened his wings, and they were strong! They lifted him up and carried him to a lake where apple trees were scattering their blossom.', g: 'river', c: ['spring', 'reeds', [['swan', -260, 1.05, { c: '#F0E8DA' }], ['bird', 290, .9, { c: '#DDB09A' }, 0, 1]], 'water'], fl: [['sun', 0, 520, .7], ['butterfly', 200, 440, .7, { c: '#E6B9BB' }]] },
+    { t: 'The face in the water', x: 'Three swans came gliding toward him. He bowed his head and waited to be mocked. Then he saw himself in the water: a white swan with a long, graceful neck. The others stroked him gently with their beaks.', g: 'river', c: ['spring', 'reeds', [['Z', -290, 1.15], ['Z', 230, 1.15, {}, 0, 1], ['Z', 440, .85, {}, 0, 1]], 'water'], fl: [['cloud', -200, 560, .7]], sec: 430 },
+    { t: 'The newest swan on the lake', x: 'Children came running. “There is a new swan!” He did not grow proud. Under his wing he kept one grey feather, and showed it to every little one who stood alone. “Wait,” he told them. “You will find out.”', g: 'river', c: ['spring', 'reeds', [['Z', -250, 1.25], ['U', 200, .8, {}, 0, 1], ['person', 350, 1, { hs: 'braids', hair: '#BC8061', wear: 'dress', c1: '#F1C5A9', c2: '#FAF7F0', aL: 110, f: -1 }], ['person', 460, .95, { hs: 'curly', hair: '#594B40', skin: '#A87557', c1: '#A3CBC9', f: -1 }]], 'water'], fl: [['sun', 30, 530, .7], ['butterfly', -100, 440, .7, { c: '#F3DFA2' }]] },
+  ],
+};

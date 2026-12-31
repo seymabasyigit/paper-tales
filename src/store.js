@@ -1,0 +1,5 @@
+const KEY = 'paper-tales:2', def = () => ({ vol: { nar: .95, amb: .4, sfx: .6 }, rate: 1, auto: true, voice: 'recorded', motion: 'auto', books: {}, history: [] });
+const load = () => { try { const j = JSON.parse(localStorage.getItem(KEY)); return j ? { ...def(), ...j, vol: { ...def().vol, ...j.vol } } : def(); } catch { return def(); } };
+export const store = { s: load(), subs: new Set(), book(id) { return this.s.books[id] ??= { page: 0, done: 0, mark: null, secrets: [] }; }, peek(id) { return this.s.books[id] || { page: 0, done: 0, mark: null, secrets: [] }; },
+  save() { try { localStorage.setItem(KEY, JSON.stringify(this.s)); } catch { /* private mode: keep going in memory */ } this.subs.forEach(f => f()); }, log(id) { const h = this.s.history.filter(x => x.id !== id || new Date(x.t).toDateString() !== new Date().toDateString()); this.s.history = [{ id, t: Date.now() }, ...h].slice(0, 60); this.save(); }, reset() { this.s = { ...def() }; this.save(); } };
+export const reduced = () => store.s.motion === 'less' || (store.s.motion === 'auto' && matchMedia('(prefers-reduced-motion: reduce)').matches);

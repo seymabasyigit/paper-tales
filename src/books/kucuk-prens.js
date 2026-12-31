@@ -1,0 +1,31 @@
+export default {
+  id: 'kucuk-prens', n: 2, title: 'The Little Prince', author: 'Antoine de Saint-Exupéry', demo: true,
+  blurb: 'A desert prince carries a fallen star back home.',
+  tale: 'The One Who Took a Star Home',
+  cover: { sky: 'night', base: 'sand', items: [['dunes', 0, .75], ['planet', -160, .95, { c: '#E4A297', ring: '#F3DFA2' }, 330], ['planet', 185, .6, { c: '#A3CBC9' }, 420], ['stars', 40, .9, {}, 480], ['balloon', 80, .95, { c: '#CEC5E3' }, 60], ['tent', -170, .55], ['person', -40, .75, { skin: '#A87557', hair: '#594B40', hs: 'curly', wear: 'robe', c1: '#F1C5A9', c2: '#B18C3E', hR: ['star', .5], aR: 130 }]] },
+  spineArt: ['planet', 0, .74, { c: '#E4A297', ring: '#F3DFA2' }],
+  secret: ['star', {}, .45],
+  env: { ground: 'sand', grass: ['#B18C3E', '#DED2BF', '#A48D78'], density: .1, sky: ['gold', 'dusk', 'night'], fx: ['stars', 'motes'], ambient: 'night',
+    props: [['dunes', { w: 700 }, 2.6, 5], ['palm', {}, 1.7, 5], ['planet', { c: '#E4A297', ring: '#F3DFA2' }, 2, 2, 3.4], ['planet', { c: '#CEC5E3' }, 1.4, 2, 4.2], ['rocks', { c: '#F1C5A9', moss: false }, 1.3, 5]] },
+  back: {
+    desert: ['sand', [['dunes', 0, 1.15], ['tent', -300, 1.5], ['palm', 360, 1.6], ['palm', 450, 1.2, {}, 0, 1]]],
+    space: ['sand', [['backdrop', 0, 1, { c: '#60748E', stars: 1 }], ['planet', -330, 2, { c: '#E4A297', ring: '#F3DFA2' }, 60], ['planet', 330, 2.5, { c: '#91AEC9' }, 40], ['stars', 0, 1.7, {}, 260]]],
+    clocks: ['floor', [['clock', -400, 2.1], ['clock', -180, 2.6], ['clock', 170, 2.7], ['clock', 390, 2.2]]],
+    garden: ['grass', [['planet', 0, 3.3, { c: '#B8C8A9' }, 0], ['roundtree', -380, 1.5, { fl: '#E6B9BB' }], ['roundtree', 390, 1.4, { fl: '#F3DFA2' }]]] },
+  mid: {
+    camp: ['sand', [['rocks', -430, 1.3, { c: '#F1C5A9', moss: false }], ['palm', 430, 1.1], ['lantern', -230, 1.3]]],
+    stars: ['sand', [['crystal', -430, 1.4, { c: '#F3DFA2' }], ['crystal', 430, 1.5, { c: '#CEC5E3' }], ['star', -220, 1.3], ['star', 240, 1.1]]],
+    bloom: ['grass', [['lupin', -420, 1.6], ['mushroom', 410, 1.2, { c: '#CEC5E3' }], ['flowers', 220, 1.2]]] },
+  front: { sand: ['sand', [['pebbles', -400, 1.3], ['hedgehog', 470, .9]]], bloom: ['grass', [['flowers', -450, 1.1], ['flowers', 440, 1.1]]] },
+  spreads: [
+    { t: 'The little prince of the wind', x: 'In a land where the sand looked like a sea lived a little prince without a crown. Each evening he sat before his tent and wished the stars good night, one by one.', g: 'sand', c: ['desert', 'camp', [['P', -240, 1.25], ['fire', 210, .9]], 'sand'], fl: [['star', 120, 520, .8], ['star', -80, 560, .55]] },
+    { t: 'The fallen star', x: 'One night a thin little bell rang from the sky. On the sand lay a tiny star, trembling as if it were cold. The prince took it gently between his hands.', g: 'sand', c: ['desert', 'camp', [['P', -230, 1.25, { hR: ['star', .8], aR: 100 }], ['hedgehog', 260, 1.4, {}, 0, 1]], 'sand'], fl: [['moon', 330, 460, .8]], sec: 420 },
+    { t: 'Two in a basket', x: '“I will take you home,” said the prince. The hedgehog brought a blanket, the prince a lantern. The old balloon swelled softly, and the desert became a folded yellow handkerchief below.', g: 'sand', c: ['space', 'stars', [['balloon', -250, 1.15, { c: '#E4A297' }], ['P', 230, 1, { hR: ['lantern', .7, 40] }]], 'sand'], fl: [['cloud', 0, 420, .8]] },
+    { t: 'The planet of clocks', x: 'On the first planet everyone was running. “Where to?” asked the prince. Nobody knew. The star glowed quietly and every clock fell silent. For one moment, everybody looked up.', g: 'tile', c: ['clocks', 'stars', [['person', -280, 1.15, { hat: 'top', c1: '#8875AC', hR: ['clock', .3], aL: 70 }], ['person', -410, 1.05, { hs: 'bun', hair: '#A48D78', wear: 'dress', c1: '#A3CBC9' }], ['P', 260, 1.15, { hL: ['star', .6], aL: 100 }]], 'sand'], fl: [['star', 0, 540, .7]] },
+    { t: 'The planet of echoes', x: 'On the second planet lived one lonely echo. “Hello!” said the prince. “Hello!” said the echo. When he laughed, it laughed too. A kind word, it turns out, makes you happy twice.', g: 'night', c: ['space', 'stars', [['P', -250, 1.2, { aR: 130 }], ['P', 250, 1.2, { aL: 130, c1: '#CEC5E3', skin: '#CEC5E3', hair: '#8875AC', f: -1 }]], 'sand'], fl: [['planet', 0, 440, .7, { c: '#A3CBC9' }]], sec: -430 },
+    { t: 'The slow garden', x: 'On the third planet the gardener was a snail. “A flower that hurries forgets its scent,” she said. So the prince waited. Toward morning, a small bud opened just for him.', g: 'meadow', c: ['garden', 'bloom', [['snail', -270, 1.9], ['P', 250, 1.15, { aL: 60 }]], 'bloom'], fl: [['butterfly', -120, 480, .8, { c: '#F1C5A9' }]] },
+    { t: 'The gap in the sky', x: 'At last they found a small gap in the sky, shaped exactly like a star. As it settled in, the star whispered, “Now I am home. And whenever you look up, you are at home with me.”', g: 'night', c: ['space', 'stars', [['P', -240, 1.2, { aR: 150, hR: ['star', .8] }], ['hedgehog', 260, 1.3, {}, 0, 1]], 'sand'], fl: [['star', 60, 520, 1.2], ['star', -140, 560, .6], ['star', 260, 560, .5]], sec: 420 },
+    { t: 'Lights in the desert', x: 'When the prince came home the desert looked different. In every tent there was a lantern, and beside every lantern, someone. “So stars live down here too,” he said, and wished them all good night.', g: 'sand', c: ['desert', 'camp', [['P', -220, 1.25, { hR: ['lantern', .8, 40], aR: 60 }], ['person', 250, 1.15, { hs: 'long', hair: '#594B40', skin: '#A87557', wear: 'dress', c1: '#8875AC', c2: '#F3DFA2', pat: 'dots' }], ['hedgehog', 420, 1]], 'sand'], fl: [['moon', 240, 480, .8], ['star', -60, 540, .9]] },
+  ],
+  cast: { P: ['person', { skin: '#A87557', hair: '#594B40', hs: 'curly', wear: 'robe', c1: '#F1C5A9', c2: '#B18C3E' }] },
+};

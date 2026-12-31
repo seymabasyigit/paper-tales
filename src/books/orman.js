@@ -1,0 +1,31 @@
+export default {
+  id: 'orman', n: 12, title: 'The Jungle Book', author: 'Rudyard Kipling',
+  blurb: 'A boy raised by wolves, and the law of the jungle.',
+  cover: { sky: 'sage', base: 'dark', items: [['jungle', -200, 1.15], ['palm', 200, 1.3], ['fullmoon', 60, 1.5, {}, 330], ['X', -40, 1.0, {}, 110], ['cliff', -40, .42, {}, 0], ['M', 100, 1.1], ['fern', 200, .9], ['fern', -190, .8]] },
+  spineArt: ['X', -16, .72, { L: 100 }],
+  secret: ['frogsit', {}, .5],
+  cast: { M: ['person', { hs: 'curly', hair: '#35445B', skin: '#A87557', c1: '#A87557', sleeve: '#A87557', c2: '#A87557', scarf: '#A87557', belt: '#A87557', bare: '#B46055', legs: '#A87557', boots: '#A87557' }], B: ['beast', { c: '#A48D78', L: 175, h: 86, r: 42, sn: 20, ear: 'round', tail: 'stub' }], X: ['beast', { c: '#35445B', belly: '#60748E', L: 165, h: 80, r: 32, sn: 16, ear: 'round' }], T: ['beast', { c: '#E4A297', stripes: '#594B40', belly: '#FAF7F0', L: 175, h: 82, r: 38, sn: 18, ear: 'round', teeth: 1 }], W: ['beast', { c: '#91AEC9', tail: 'bush', L: 140, h: 80 }] },
+  env: { ground: 'meadow', grass: ['#48634A', '#637D57', '#A5B99A'], density: 1, sky: ['dusk', 'day', 'gold'], fx: ['fireflies', 'leaves'], ambient: 'jungle',
+    props: [['jungle', {}, 2.4, 9], ['palm', {}, 2, 7], ['fern', { c: '#758B65' }, 1.8, 12], ['ruin', {}, 2, 2], ['bush', { c: '#637D57', fl: '#E4A297' }, 1.5, 6]] },
+  back: {
+    cave: ['dark', [['hills', 0, 1.15, { c: '#637D57' }], ['cave', -270, 1.6], ['jungle', 340, 1.3]]],
+    deep: ['dark', [['jungle', -360, 1.35], ['palm', -110, 1.2], ['jungle', 340, 1.4, { c: '#637D57' }]]],
+    ruins: ['dark', [['ruin', 0, 1.8], ['palm', -420, 1.5], ['palm', 430, 1.5]]],
+    river: ['water', [['hills', 0, 1.15, { c: '#A5B99A' }], ['waterfall', 0, 1.45], ['palm', -380, 1.4], ['jungle', 400, 1.2]]],
+    village: ['grass', [['hills', 0, 1.15], ['house', -290, 1.3, { wall: '#DDB09A', roof: '#B18C3E', fl: false }], ['house', 60, 1, { wall: '#E6CBAB', roof: '#A48D78', fl: false }], ['palm', 380, 1.5]]] },
+  mid: {
+    ferns: ['dark', [['fern', -430, 2], ['bush', -250, 1.1, { fl: '#E4A297' }], ['fern', 430, 2.1]]],
+    rocks: ['rock', [['rocks', -420, 1.5], ['fern', 420, 1.8]]],
+    reeds: ['water', [['reeds', -430, 1.5], ['lily', 260, 1.3], ['reeds', 440, 1.4]]] },
+  front: { jungle: ['dark', [['fern', -480, .9], ['fern', 480, .8]]], water: ['water', [['pebbles', 440, 1.2]]] },
+  spreads: [
+    { t: 'The cub in the cave', x: 'As the moon rose over the Seeonee hills, a small human child came toddling into the wolves’ cave. He was not afraid at all; he laughed. “How little, and how bold!” said Mother Wolf.', g: 'forest', c: ['cave', 'ferns', [['W', -290, 1.25], ['M', 210, .75], ['W', 390, .8, { c: '#BBD8EA', L: 100, h: 52 }, 0, 1]], 'jungle'], fl: [['fullmoon', 60, 480, .8]] },
+    { t: 'The Council Rock', x: 'The wolves met to speak about the child. “Who stands for him?” Old Baloo the bear rose. “I do. I will teach him the Law.” And Bagheera the black panther bowed his head. “So do I.”', g: 'stone', c: ['cave', 'rocks', [['B', -300, 1.3], ['M', 160, .85], ['X', 340, 1.15, {}, 0, 1]], 'jungle'], fl: [['fullmoon', 160, 500, .7], ['star', -330, 560, .5]], sec: -440 },
+    { t: 'The law of the jungle', x: 'Mowgli learned the speech of every creature. He greeted the bird as a bird and the snake as a snake: “We be of one blood, you and I.” “Do not forget those words,” growled Baloo. “One day they will save you.”', g: 'forest', c: ['deep', 'ferns', [['M', -210, 1.1, { aR: 110 }], ['B', 280, 1.25, {}, 0, 1]], 'jungle'], fl: [['bird', 0, 430, .8, { c: '#E4A297' }], ['butterfly', -300, 500, .7, { c: '#F3DFA2' }]] },
+    { t: 'The city of the monkeys', x: 'The monkeys stole Mowgli and carried him to a ruined city. They chattered a great deal and finished nothing. Mowgli called to the kite in the sky, “We be of one blood! Tell my friends where I am!”', g: 'stone', c: ['ruins', 'rocks', [['person', -400, .95, { head: 'monkey', c1: '#DDB09A', legs: '#DDB09A', tail: 1, aL: 120 }], ['person', -260, .85, { head: 'monkey', c1: '#DDB09A', legs: '#DDB09A', tail: 1, aR: 120 }], ['M', 210, 1.05, { sad: 1 }], ['person', 400, .9, { head: 'monkey', c1: '#DDB09A', legs: '#DDB09A', tail: 1, aL: 110, aR: 110 }]], 'jungle'], fl: [['flybird', 0, 560, .9, { c: '#A48D78' }]], sec: 440 },
+    { t: 'The dance of Kaa', x: 'Baloo and Bagheera brought Kaa, the great python. In the moonlight Kaa drew slow, slow circles, and all the monkeys fell asleep. Mowgli yawned. “Is the show over?” he asked.', g: 'stone', c: ['ruins', 'ferns', [['snake', -260, 1.4], ['M', 210, 1.05, { sleep: 1 }], ['X', 390, .8, {}, 0, 1]], 'jungle'], fl: [['fullmoon', 280, 500, .7]] },
+    { t: 'The red flower', x: 'Shere Khan the tiger was hunting for Mowgli. “Bring the red flower from the village,” said Bagheera. That was what all the animals called fire. Mowgli carried the embers home in a pot.', g: 'path', c: ['village', 'ferns', [['M', -230, 1.15], ['fire', 180, 1], ['X', 370, 1, {}, 0, 1]], 'jungle'], fl: [['moon', 160, 500, .8]] },
+    { t: 'The eyes of the tiger', x: 'Mowgli lifted the burning branch. Shere Khan’s stripes trembled. “Go,” said the boy, “and never come back to these hills.” The great tiger laid back his ears and melted into the dark.', g: 'forest', c: ['deep', 'rocks', [['M', -230, 1.2, { hR: ['fire', .5], aR: 100 }], ['T', 290, 1.3, {}, 0, 1]], 'jungle'], fl: [['star', 0, 560, .6]], sec: -430 },
+    { t: 'Two worlds', x: 'Mowgli stood at the river. On one side were the lights of the village, on the other the voice of the jungle. “Even if you go,” said Bagheera, “the jungle will not forget. We be of one blood, you and we.”', g: 'river', c: ['river', 'reeds', [['M', 200, 1.15, { f: -1 }], ['X', -190, .95], ['B', -410, 1]], 'water'], fl: [['sun', 0, 560, .6], ['butterfly', 280, 440, .7, { c: '#F3DFA2' }]] },
+  ],
+};

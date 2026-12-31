@@ -1,0 +1,32 @@
+export default {
+  id: 'hansel', n: 8, title: 'Hansel and Gretel', author: 'The Brothers Grimm',
+  blurb: 'Pebbles in the moonlight and a house made of sugar.',
+  cover: { sky: 'dusk', base: 'dark', items: [['pine', -200, 1.1], ['pine', 205, 1.2], ['candyhouse', 40, 1.35], ['H', -150, .95], ['G', -70, .9], ['pebbles', 90, .9], ['moon', 150, .7, {}, 440]] },
+  spineArt: ['candyhouse', 0, .44, {}],
+  secret: ['ladybug', { }, .6],
+  cast: { H: ['person', { hs: 'short', hair: '#BC8061', c1: '#A3CBC9', vest: '#A47C53', legs: '#594B40', hat: 'cap', hatc: '#758B65' }], G: ['person', { hs: 'braids', hair: '#BC8061', wear: 'dress', c1: '#E4A297', c2: '#FAF7F0', apron: '#FAF7F0' }], C: ['person', { hs: 'bun', hair: '#DED2BF', nose: 20, wear: 'dress', c1: '#8875AC', c2: '#F3DFA2', hat: 'witch', hatc: '#35445B' }], B: ['person', { hs: 'short', hair: '#594B40', beard: '#A48D78', c1: '#91A68A', legs: '#594B40', belt: '#A4654E' }] },
+  env: { ground: 'meadow', grass: ['#637D57', '#A47C53', '#91A68A'], density: .9, sky: ['gold', 'night', 'dawn'], fx: ['fireflies', 'leaves'], ambient: 'night',
+    props: [['pine', { c: '#647F6D' }, 2.5, 11], ['bare', { c: '#A48D78' }, 1.8, 5], ['mushroom', { c: '#E6B9BB' }, .9, 6], ['fern', {}, 1.3, 8]] },
+  back: {
+    cottage: ['grass', [['hills', 0, 1.15], ['house', -270, 1.5, { wall: '#E6CBAB', roof: '#A47C53', fl: false }], ['pine', 300, 1.35], ['pine', 440, 1.5]]],
+    dark: ['dark', [['pine', -430, 1.6], ['bare', -270, 1.4, { c: '#A48D78' }], ['pine', 120, 1.1], ['pine', 290, 1.4], ['pine', 450, 1.6]]],
+    candy: ['dark', [['pine', -430, 1.5], ['candyhouse', 0, 1.9], ['pine', 430, 1.5]]],
+    kitchen: ['floor', [['window', 0, 1.75, { c: '#E6CBAB', sky: '#60748E', night: 1 }], ['oven', 370, 1.7]]],
+    lake: ['water', [['mountains', 0, 1.15, { c: '#BBD8EA' }], ['hills', 0, 1.15, { c: '#A5B99A' }]]] },
+  mid: {
+    ferns: ['dark', [['fern', -430, 1.7], ['mushroom', 280, .8], ['fern', 430, 1.6]]],
+    sweets: ['grass', [['mushroom', -420, 1.1, { c: '#E6B9BB' }], ['flowers', -260, 1.2], ['mushroom', 420, 1.2, { c: '#CEC5E3' }]]],
+    kitchen: ['floor', [['cage', -370, 1.7], ['table', 380, .8]]],
+    reeds: ['water', [['reeds', -430, 1.6], ['reeds', 430, 1.7], ['lily', 230, 1.1]]] },
+  front: { wood: ['dark', [['pebbles', -430, 1.2], ['mushroom', 480, .5]]], floor: ['floor', [['sack', 490, .9]]] },
+  spreads: [
+    { t: 'A house at the forest’s edge', x: 'At the edge of a forest lived a poor woodcutter with his two children. That winter there was little bread. Hansel filled his pockets with white pebbles. “Do not worry, Gretel. We will find the way.”', g: 'path', c: ['cottage', 'ferns', [['H', -230, 1.15], ['G', 210, 1.1], ['B', 400, 1.35, { sad: 1 }]], 'wood'], fl: [['cloud', 80, 540, .8]] },
+    { t: 'The light of the pebbles', x: 'When they were lost deep in the forest, the moon rose. The pebbles shone like small silver coins. From light to light the two walked, and before morning they were home.', g: 'forest', c: ['dark', 'ferns', [['H', -260, 1.15, { hR: ['lantern', .7, 30] }], ['G', -110, 1.05], ['pebbles', 280, 1.7]], 'wood'], fl: [['fullmoon', 60, 480, .9]] },
+    { t: 'The breadcrumbs', x: 'The next time, Hansel had only bread in his pocket. He dropped crumbs along the way. But the birds were hungry too, and ate them one by one. Now there was no path back.', g: 'forest', c: ['dark', 'ferns', [['H', -270, 1.1, { sad: 1 }], ['G', -120, 1.05, { wow: 1 }], ['bird', 210, 1.2, { c: '#A3CBC9' }, 0, 1], ['bird', 350, 1.1, { c: '#E6B9BB' }]], 'wood'], fl: [['flybird', 180, 480, .8], ['flybird', -40, 540, .6]], sec: 440 },
+    { t: 'The house of sugar', x: 'Three days later a white bird led them to a clearing. There stood a house with gingerbread walls, a roof of icing and windows of sugar! The hungry children took a bite from one corner.', g: 'path', c: ['candy', 'sweets', [['H', -280, 1.1, { aR: 100 }], ['G', 250, 1.05, { aL: 100, f: -1 }]], 'wood'], fl: [['flybird', -330, 540, .8], ['cloud', 380, 560, .6]] },
+    { t: '“Who is nibbling my house?”', x: 'The door creaked and an old woman came out. “Come in, dears, I will make you pancakes.” The beds were soft and her voice was sweet. But in the morning she locked Hansel in a cage.', g: 'path', c: ['candy', 'sweets', [['C', -260, 1.3, { aR: 70 }], ['H', 200, 1.1, { f: -1 }], ['G', 340, 1.05, { f: -1 }]], 'wood'], fl: [['moon', -360, 500, .7]], sec: -440 },
+    { t: 'Gretel’s clever plan', x: 'The witch lit the oven. “Look inside. Is it hot?” Gretel asked innocently, “How do I look?” The witch bent down to show her. Gretel pushed the door shut, snatched the key, and ran!', g: 'wood', c: ['kitchen', 'kitchen', [['H', -270, 1, { aR: 100 }], ['G', 200, 1.15, { hL: ['key', .7], aL: 80 }], ['C', 380, 1.2, { wow: 1 }]], 'floor'], fl: [['star', -60, 540, .5]] },
+    { t: 'The white duck on the lake', x: 'Hand in hand they fled. A wide lake lay before them, without a bridge. A white duck came near. “One at a time,” said Gretel, “so our friend’s back will not grow tired.”', g: 'sea', c: ['lake', 'reeds', [['duck', -260, 2], ['G', 210, 1.1, { f: -1 }], ['H', 360, 1.15, { f: -1 }]], 'wood'], fl: [['sun', 300, 520, .7]], sec: -430 },
+    { t: 'Home again', x: 'First they knew the trees, then the chimney, then their father. He held them close and never let them go again. One pebble was left in Hansel’s pocket. They set it on the windowsill.', g: 'path', c: ['cottage', 'sweets', [['B', -260, 1.4, { aL: 60, aR: 70 }], ['H', 180, 1.1, { f: -1, aL: 80 }], ['G', 320, 1.05, { f: -1, aL: 80 }]], 'wood'], fl: [['sun', 110, 520, .7], ['butterfly', -60, 460, .7]] },
+  ],
+};

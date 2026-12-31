@@ -1,0 +1,31 @@
+export default {
+  id: 'oz', n: 6, title: 'The Wizard of Oz', author: 'L. Frank Baum',
+  blurb: 'A cyclone, a yellow brick road and four companions.',
+  cover: { sky: 'mint', base: 'grass', items: [['oztower', 0, .95, {}, 120], ['road', 0, 1.5], ['D', -30, .95], ['S', -165, .95], ['T', 80, .92], ['L', 185, .95], ['sunflower', -210, .6], ['balloon', 160, .5, { c: '#F3DFA2' }, 400]] },
+  spineArt: ['oztower', 0, .32, {}],
+  secret: ['rose1', {}, .8],
+  cast: { D: ['person', { hs: 'braids', hair: '#A4654E', wear: 'dress', c1: '#BBD8EA', c2: '#FAF7F0', pat: 'check', sock: '#FAF7F0', boots: '#A48D78' }], S: ['person', { head: 'scare', hat: 'witch', hatc: '#476887', c1: '#91AEC9', legs: '#A48D78' }], T: ['person', { head: 'tin', c1: '#DCEBF2', legs: '#7899AB', belt: '#60748E' }], L: ['person', { head: 'lion', c1: '#F3DFA2', legs: '#F3DFA2', tail: 1 }], X: ['beast', { c: '#594B40', L: 62, h: 34, r: 19, sn: 12, tail: 'stub' }] },
+  env: { ground: 'meadow', grass: ['#647F6D', '#A5B99A', '#507F70'], density: 1, sky: ['storm', 'day', 'gold'], fx: ['petals', 'motes'], ambient: 'meadow',
+    props: [['oztower', {}, 2.6, 1], ['sunflower', {}, 1.7, 7], ['corn', {}, 1.5, 7], ['roundtree', { c: '#9EC6B8' }, 1.8, 6], ['flowers', { n: 14, cs: ['#E4A297', '#B46055'] }, 1.5, 6]] },
+  back: {
+    kansas: ['grass', [['hills', 0, 1.15, { c: '#DED2BF' }], ['house', -260, 1.4, { wall: '#DED2BF', roof: '#A48D78', fl: false }], ['windmill', 370, 1.5]]],
+    munch: ['grass', [['hills', 0, 1.15], ['house', -330, 1.4, { wall: '#BBD8EA', roof: '#476887' }], ['roundtree', 80, 1.4, { fl: '#FAF7F0' }], ['house', 360, 1.3, { wall: '#DCEBF2', roof: '#638DA9' }]]],
+    wood: ['dark', [['hills', 0, 1.15], ['tree', -330, 1.4, { c: '#91A68A' }], ['pine', 110, 1.1], ['tree', 370, 1.4, { c: '#647F6D' }]]],
+    city: ['grass', [['hills', 0, 1.15, { c: '#9EC6B8' }], ['oztower', 0, 1.75], ['roundtree', -420, 1.3], ['roundtree', 420, 1.3]]],
+    hall: ['floor', [['window', 0, 1.75, { c: '#9EC6B8', sky: '#F3DFA2' }]]] },
+  mid: {
+    field: ['grass', [['corn', -420, 1.6], ['sunflower', 410, 1.4], ['fence', 240, 1]]],
+    poppy: ['grass', [['flowers', -420, 1.7, { n: 14, cs: ['#E4A297', '#B46055', '#E6B9BB'] }], ['flowers', 420, 1.8, { n: 14, cs: ['#E4A297', '#B46055', '#E6B9BB'] }]]],
+    road: ['grass', [['road', 0, 2.2], ['bush', -430, 1.7, { fl: '#F3DFA2' }], ['bush', 430, 1.7, { fl: '#E6B9BB' }]]] },
+  front: { grass: ['grass', [['flowers', -460, 1], ['ladybug', 450, 1]]], poppies: ['grass', [['flowers', -450, 1.1, { n: 12, cs: ['#E4A297', '#B46055'] }], ['flowers', 450, 1.1, { n: 12, cs: ['#E4A297', '#B46055'] }]]] },
+  spreads: [
+    { t: 'The cyclone', x: 'On the grey plains of Kansas, Dorothy lived with her dog Toto. One day the wind began to howl. A cyclone lifted the house like a hat, spun it round and round, and carried it far away.', g: 'path', c: ['kansas', 'field', [['D', -240, 1.2, { wow: 1 }], ['X', -110, 1], ['tornado', 290, .95]], 'grass'], fl: [['cloud', 60, 550, .8, { c: '#7899AB' }]] },
+    { t: 'The silver shoes', x: 'The house came down in a land full of flowers. A good witch smiled. “These silver shoes are yours now. If you wish to go home, go to the Emerald City. Follow the road of yellow brick.”', g: 'brick', c: ['munch', 'road', [['person', -280, 1.2, { hs: 'bun', hair: '#DED2BF', wear: 'robe', c1: '#FAF7F0', c2: '#F3DFA2', hat: 'witch', hatc: '#CEC5E3', hR: ['star', .4], aR: 110 }], ['D', 220, 1.15, { f: -1, boots: '#7899AB' }], ['X', 370, .95]], 'grass'], fl: [['sun', 0, 520, .6]], sec: 440 },
+    { t: 'The scarecrow’s wish', x: 'In a field, a scarecrow winked. “There is only straw in my head,” he said. “Would the Wizard give me some brains?” Dorothy lifted him off his pole. With two, the road felt shorter.', g: 'brick', c: ['munch', 'field', [['S', -250, 1.25, { aL: 75, aR: 75 }], ['D', 230, 1.15, { f: -1 }], ['X', 390, .9]], 'grass'], fl: [['flybird', 100, 480, .7, { c: '#60748E' }]] },
+    { t: 'A heart, and some courage', x: 'In the forest they found a man of tin, rusted still, who wished for a heart. Then came a lion who roared but feared his own shadow, and wished for courage. Four friends walked on.', g: 'brick', c: ['wood', 'road', [['T', -400, 1.15], ['S', -240, 1.15], ['D', 200, 1.05], ['L', 380, 1.2]], 'grass'], fl: [['butterfly', 0, 430, .7, { c: '#F3DFA2' }]] },
+    { t: 'The field of poppies', x: 'The scent of the red poppies sent Dorothy to sleep. The field mice pulled a cart with tiny strings and saved her. Sometimes the smallest friends carry the greatest load.', g: 'meadow', c: ['city', 'poppy', [['L', -400, 1.05], ['person', -230, .8, { head: 'mouse', c1: '#CEC5E3' }], ['person', 220, .75, { head: 'mouse', c1: '#A3CBC9' }], ['D', 370, 1.1, { sleep: 1 }]], 'poppies'], fl: [['cloud', -320, 540, .7]], sec: -430 },
+    { t: 'The Emerald City', x: 'In a city where everything shone green, a great voice boomed, “I am Oz!” Toto pulled the curtain. Behind it stood a small old man. “I am a good man,” he said, “just a very bad wizard.”', g: 'tile', c: ['hall', 'road', [['person', -260, 1.15, { hs: 'bald', beard: '#FAF7F0', glasses: 1, hat: 'top', hatc: '#507F70', c1: '#9EC6B8', vest: '#507F70' }], ['D', 220, 1.1, { f: -1 }], ['X', 100, .8, {}, 0, 1], ['S', 390, 1.1]], 'grass'], fl: [['star', 0, 520, .7]] },
+    { t: 'What you already had', x: '“The best ideas on the road were yours,” Oz told the scarecrow. To the tin man, “You wept for everyone.” To the lion, “You were afraid, and you went on.” What they sought had been with them all along.', g: 'tile', c: ['hall', 'poppy', [['S', -390, 1.2, { aR: 110 }], ['T', -220, 1.15, { aR: 90 }], ['L', 270, 1.25]], 'grass'], fl: [['crown', 100, 500, .9]], sec: 430 },
+    { t: 'No place like home', x: 'The good witch whispered, “Knock your heels together three times.” Tap, tap, tap! When Dorothy opened her eyes she was in Kansas. “Oh, Aunt Em,” she said, “I am so glad to be home again!”', g: 'path', c: ['kansas', 'field', [['D', -200, 1.2], ['X', -340, 1], ['person', 240, 1.3, { hs: 'bun', hair: '#A48D78', wear: 'dress', c1: '#E6B9BB', apron: '#FAF7F0', aL: 60, aR: 60 }]], 'grass'], fl: [['rainbow', 0, 380, .5, { r: 250 }]] },
+  ],
+};

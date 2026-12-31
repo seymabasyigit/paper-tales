@@ -1,0 +1,30 @@
+export default {
+  id: 'kirmizi', n: 7, title: 'Little Red Riding Hood', author: 'The Brothers Grimm',
+  blurb: 'A basket, a path through the woods and a very curious wolf.',
+  cover: { sky: 'rose', base: 'dark', items: [['pine', -190, 1.2], ['birch', 175, 1, { c: '#F1C5A9' }], ['K', -30, 1.45], ['beast', 95, .8, { c: '#60748E', tail: 'bush' }, 0, 1], ['mushroom', 200, .4], ['flowers', -170, .8]] },
+  spineArt: ['K', 0, .56, { hR: null }],
+  secret: ['mushroom', { c: '#B46055' }, .28],
+  cast: { K: ['person', { hs: 'bob', hair: '#A4654E', hood: '#B46055', cape: '#B46055', wear: 'dress', c1: '#F0E8DA', c2: '#A45154', sleeve: '#B46055', hR: ['basket', .6, 14] }], N: ['person', { hs: 'bun', hair: '#DED2BF', glasses: 1, wear: 'dress', c1: '#CEC5E3', c2: '#FAF7F0', apron: '#FAF7F0' }], Wf: ['beast', { c: '#7899AB', tail: 'bush', teeth: 1, L: 150, h: 84 }], A: ['person', { hs: 'short', hair: '#594B40', beard: '#594B40', hat: 'brim', hatc: '#48634A', feather: '#E4A297', c1: '#758B65', legs: '#A48D78' }] },
+  env: { ground: 'meadow', grass: ['#48634A', '#758B65', '#91A68A'], density: 1, sky: ['dawn', 'day', 'gold'], fx: ['leaves', 'motes'], ambient: 'forest',
+    props: [['pine', {}, 2.4, 12], ['birch', { c: '#F1C5A9' }, 2, 6], ['mushroom', { c: '#B46055' }, .9, 7], ['fern', {}, 1.4, 9]] },
+  back: {
+    home: ['grass', [['hills', 0, 1.15], ['house', -290, 1.55, { roof: '#B46055' }], ['tree', 350, 1.4, { fruit: '#B46055' }]]],
+    wood: ['dark', [['pine', -430, 1.5], ['pine', -270, 1.35], ['birch', 270, 1.35, { c: '#F1C5A9' }], ['pine', 430, 1.6], ['hills', 0, 1.1, { c: '#91A68A' }]]],
+    cottage: ['dark', [['pine', -430, 1.5], ['house', 240, 1.5, { roof: '#A48D78', wall: '#F0E8DA' }], ['pine', 450, 1.4], ['tree', -260, 1.2]]],
+    room: ['floor', [['window', 0, 1.75, { c: '#E6B9BB', sky: '#BBD8EA' }], ['hearth', -390, 1.6], ['clock', 420, 2.1]]] },
+  mid: {
+    ferns: ['dark', [['fern', -430, 1.7], ['mushroom', -270, .7], ['fern', 430, 1.8], ['mushroom', 270, .8, { c: '#F1C5A9' }]]],
+    blooms: ['grass', [['flowers', -420, 1.5], ['lupin', 420, 1.6], ['fence', -230, .9]]],
+    bed: ['floor', [['bed', 300, 1.5, { c: '#A3CBC9' }], ['table', -390, .85]]] },
+  front: { wood: ['dark', [['mushroom', -470, .5], ['flowers', 460, .9]]], floor: ['floor', [['basket', -480, 1.1]]] },
+  spreads: [
+    { t: 'The red velvet hood', x: 'There was once a girl who never took off the red hood her grandmother had sewn. One morning her mother gave her a basket. “Grandmother is ill. Take her this, and do not leave the path.”', g: 'path', c: ['home', 'blooms', [['person', -260, 1.35, { hs: 'bun', hair: '#A4654E', wear: 'dress', c1: '#A5B99A', c2: '#FAF7F0', apron: '#FAF7F0', aR: 70 }], ['K', 220, 1.1, { f: -1 }]], 'wood'], fl: [['sun', 80, 520, .7]] },
+    { t: 'A polite stranger', x: 'A wolf appeared among the trees. “Good morning,” he said in his sweetest voice. “Where are you going?” She did not know about wolves and was not afraid. She told him all about Grandmother’s house.', g: 'forest', c: ['wood', 'ferns', [['Wf', -290, 1.25], ['K', 240, 1.15, { f: -1 }]], 'wood'], fl: [['bird', 0, 420, .6, { c: '#BBD8EA' }]], sec: 430 },
+    { t: 'Flowers off the path', x: '“Look how lovely the flowers are,” said the wolf. The girl picked one, then saw a prettier one, and then another. Behind her the path became a thin, forgotten line.', g: 'meadow', c: ['wood', 'blooms', [['K', -240, 1.2, { hL: ['flowers', .45], aL: 80 }], ['flowers', 260, 1.5], ['Wf', 440, .7]], 'wood'], fl: [['butterfly', 60, 460, .8, { c: '#F3DFA2' }], ['butterfly', -120, 520, .6, { c: '#CEC5E3' }]] },
+    { t: 'A voice at the door', x: 'The wolf took the short way and knocked. “Who is it?” “Your granddaughter,” he called in a thin little voice. Grandmother did not trust the sound, but the wolf was already in. She hid in the cupboard.', g: 'path', c: ['cottage', 'ferns', [['Wf', -280, 1.3], ['N', 250, 1.05, { wow: 1, f: -1 }]], 'wood'], fl: [['cloud', -80, 540, .8]] },
+    { t: 'What big eyes you have!', x: '“Grandmother, what big ears you have!” “The better to hear you with.” “What big eyes you have!” “The better to see you with.” “And your mouth?” The wolf threw off the covers!', g: 'wood', c: ['room', 'bed', [['K', -250, 1.2, { wow: 1 }], ['person', 260, 1.2, { head: 'wolf', skin: '#7899AB', wear: 'robe', c1: '#DCEBF2', bonnet: '#FAF7F0', f: -1 }]], 'floor'], fl: [['star', 0, 560, .5]], sec: -450 },
+    { t: 'The snoring stops', x: 'A huntsman passing by heard the noise. “That is no old lady!” he said, and threw the door wide open. The wolf was so frightened that he leapt from the window and never came near that forest again.', g: 'wood', c: ['room', 'bed', [['A', -270, 1.35, { aR: 100 }], ['Wf', 300, 1.05, { teeth: 0 }]], 'floor'], fl: [['lantern', -120, 420, .9]] },
+    { t: 'Three plates of cake', x: 'Grandmother came out of the cupboard and the three of them sat down together. The cake was still soft. “It was a long way,” said the girl, “but today I learned what a path is for.”', g: 'wood', c: ['room', 'bed', [['N', -420, 1.15], ['table', -190, .95], ['K', 210, 1.05, { f: -1 }], ['A', 400, 1.2, { f: -1 }]], 'floor'], fl: [['star', 160, 540, .5]] },
+    { t: 'The path home', x: 'The evening sun laid a red ribbon between the trees. Little Red Riding Hood winked at the flowers, but this time she left them where they grew. A lighted window was waiting for her.', g: 'path', c: ['home', 'ferns', [['K', -230, 1.2], ['beast', 260, .85, { c: '#DDB09A', ear: 'long', tail: 'stub', L: 80, h: 40, r: 24, sn: 10 }]], 'wood'], fl: [['sun', 130, 460, .8, { face: false }], ['butterfly', -60, 480, .6, { c: '#F1C5A9' }]], sec: 420 },
+  ],
+};

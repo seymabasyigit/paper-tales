@@ -1,0 +1,30 @@
+export default {
+  id: 'karlar', n: 11, title: 'The Snow Queen', author: 'Hans Christian Andersen',
+  blurb: 'Gerda searches the edge of the world for a friend with a frozen heart.',
+  cover: { sky: 'ice', base: 'snow', items: [['icepalace', 30, .95, {}, 40], ['crystal', -200, 1.2], ['crystal', 205, 1.1], ['Q', 20, 1.35], ['pine', -150, .6, { snow: 1, c: '#7899AB' }], ['snowflake', -150, .9, {}, 440], ['snowflake', 160, .7, {}, 480]] },
+  spineArt: ['Q', 0, .5, {}],
+  secret: ['shard', {}, .5],
+  cast: { Q: ['person', { hat: 'ice', hs: 'long', hair: '#FAF7F0', wear: 'robe', c1: '#BBD8EA', c2: '#FAF7F0', cape: '#91AEC9' }], G: ['person', { hs: 'braids', hair: '#BC8061', wear: 'dress', c1: '#E4A297', c2: '#FAF7F0', scarf: '#F3DFA2', sock: '#FAF7F0', boots: '#A96B73' }], K: ['person', { hs: 'short', hair: '#594B40', c1: '#91AEC9', c2: '#E6B9BB', legs: '#60748E' }], R: ['beast', { c: '#A48D78', antlers: 1, h: 100, neck: 32, L: 130, r: 26, sn: 26, tail: 'stub', scarf: '#E4A297' }] },
+  env: { ground: 'snow', grass: ['#DCEBF2', '#BBD8EA', '#FAF7F0'], density: .35, sky: ['snowday', 'night', 'dawn'], aurora: 1, fx: ['snow', 'stars'], ambient: 'wind',
+    props: [['pine', { snow: 1, c: '#7899AB' }, 2.4, 11], ['crystal', {}, 1.9, 8], ['mountains', { w: 700 }, 3, 4], ['bare', { snow: 1, c: '#A48D78' }, 1.9, 4]] },
+  back: {
+    town: ['snow', [['house', -330, 1.5, { snow: 1, roof: '#A96B73' }], ['house', 330, 1.5, { snow: 1, roof: '#638DA9', wall: '#DCEBF2' }], ['house', 0, 1.15, { snow: 1, roof: '#8875AC', wall: '#F0E8DA' }, 20]]],
+    garden: ['grass', [['hills', 0, 1.15], ['house', -300, 1.4, { roof: '#8875AC' }], ['roundtree', 340, 1.6, { fl: '#E6B9BB' }]]],
+    north: ['snow', [['mountains', 0, 1.15, { c: '#91AEC9' }], ['pine', -400, 1.4, { snow: 1, c: '#7899AB' }], ['pine', 400, 1.5, { snow: 1, c: '#7899AB' }]]],
+    palace: ['snow', [['icepalace', 0, 1.65], ['crystal', -430, 1.9], ['crystal', 430, 2]]] },
+  mid: {
+    drift: ['snow', [['pine', -430, .95, { snow: 1 }], ['lamp', 420, 1.2]]],
+    roses: ['grass', [['bush', -420, 1.8, { fl: '#E6B9BB' }], ['lupin', 420, 1.6]]],
+    ice: ['snow', [['crystal', -430, 1.5], ['crystal', 430, 1.6], ['crystal', -270, .8, { c: '#CEC5E3' }]]] },
+  front: { snow: ['snow', [['shard', -480, .7]]], bloom: ['grass', [['flowers', -450, 1], ['flowers', 450, 1]]] },
+  spreads: [
+    { t: 'The broken mirror', x: 'Once there was a mirror that made every lovely thing look ugly. It broke high in the sky and its splinters blew away on the wind. Whoever caught one in the eye saw only what was wrong.', g: 'snow', c: ['north', 'ice', [['mirror', -260, 1.45], ['shard', 180, 1], ['shard', 290, .7], ['shard', 400, 1.1]], 'snow'], fl: [['shard', 60, 500, .7], ['shard', -100, 550, .5], ['snowflake', 240, 540, .7]] },
+    { t: 'Between two windows', x: 'Gerda and Kay grew up in two attics, with roses blooming between their windows. One winter day a splinter flew into Kay’s eye. “These roses are ugly!” he said, and went off with his sledge.', g: 'snow', c: ['town', 'drift', [['G', -240, 1.15, { sad: 1 }], ['K', 230, 1.15]], 'snow'], fl: [['snowflake', 0, 520, .8]], sec: -440 },
+    { t: 'The white sleigh', x: 'In the square stood a sleigh made of ice, and in it a shining queen in a cloak of snow. She touched Kay’s forehead. He no longer felt the cold, nor remembered Gerda.', g: 'snow', c: ['town', 'drift', [['Q', -270, 1.4, { aR: 80 }], ['sleigh', 260, 1.25], ['K', 270, .8, {}, 60]], 'snow'], fl: [['snowflake', -80, 540, .9], ['snowflake', 200, 560, .6]] },
+    { t: 'The garden of forgetting', x: 'When spring came, Gerda gave the river her new shoes and asked for her friend. In an old woman’s garden she almost forgot everything, until she saw a rose and remembered her way.', g: 'meadow', c: ['garden', 'roses', [['G', 230, 1.15, { hR: ['rose1', .9], aR: 100 }], ['person', -270, 1.25, { hs: 'bun', hair: '#FAF7F0', wear: 'dress', c1: '#CEC5E3', c2: '#FAF7F0', hat: 'brim', hatc: '#F3DFA2', band: '#E6B9BB' }]], 'bloom'], fl: [['sun', 90, 520, .7], ['butterfly', -100, 460, .7, { c: '#F3DFA2' }]] },
+    { t: 'On the reindeer’s back', x: 'In the forest a little robber girl gave her a reindeer. “Run,” she said, “and follow the northern lights.” Snow was falling like stars. Gerda was cold, but she did not stop.', g: 'snow', c: ['north', 'ice', [['R', -270, 1.35], ['G', 220, 1.15, { f: -1 }]], 'snow'], fl: [['star', 0, 520, .6], ['snowflake', 330, 520, .7]], sec: 440 },
+    { t: 'The palace of ice', x: 'The halls of the palace were empty and white. Kay was trying to spell one word with pieces of ice: ETERNITY. If he could, the Queen had promised, he would be free. But he could not find it.', g: 'snow', c: ['palace', 'ice', [['K', -240, 1.15, { sad: 1, c1: '#BBD8EA' }], ['shard', -90, .8], ['shard', 110, .7], ['Q', 290, 1.35, { f: -1 }]], 'snow'], fl: [['snowflake', -330, 560, .7]] },
+    { t: 'A warm tear', x: 'Gerda found him and threw her arms around him. Her tears fell on his heart and the ice melted. Kay wept too, and the splinter washed out of his eye. “Gerda! Where have you been so long?”', g: 'snow', c: ['palace', 'ice', [['G', -230, 1.25, { aR: 80 }], ['K', 210, 1.2, { f: -1, aL: 80 }], ['R', 420, .8]], 'snow'], fl: [['star', 0, 580, .8]], sec: -430 },
+    { t: 'Roses again', x: 'By the time they reached home it was summer. As they stepped through the door they saw that they had grown. Yet they sat side by side beneath the roses, still children at heart, and it was warm, warm summer.', g: 'meadow', c: ['garden', 'roses', [['G', -230, 1.35], ['K', 210, 1.4, { f: -1 }], ['bush', 400, 1, { fl: '#E6B9BB' }]], 'bloom'], fl: [['sun', 60, 530, .8], ['butterfly', -80, 470, .8, { c: '#E6B9BB' }]] },
+  ],
+};
